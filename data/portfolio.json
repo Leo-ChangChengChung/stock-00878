@@ -388,6 +388,12 @@
       "date": "2026-08-17",
       "type": "dividend",
       "dps": 1.01
+    },
+    {
+      "id": "div-mx1zyqj8-9m68",
+      "date": "2026-11-19",
+      "type": "dividend",
+      "dps": 1.26
     }
   ]
 }
