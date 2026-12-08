@@ -252,6 +252,12 @@
       "date": "2026-08-26",
       "price": 32.43,
       "shares": 270
+    },
+    {
+      "id": "buy-mxeb1uaq-4xqu",
+      "date": "2026-12-08",
+      "price": 28.5,
+      "shares": 250
     }
   ],
   "cashflows": [
